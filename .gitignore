@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# F1 Race Predictor: FastF1 data cache (large and re-downloadable)
+cache/
