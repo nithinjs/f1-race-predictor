@@ -110,23 +110,3 @@ Sprints are two weeks long. Note: Sprint 0 = Iteration 1 on the GitHub board, Sp
 **Planned:** #15 PostgreSQL setup and tables (6 h), #16 data pipeline backfill (8 h).
  
  
-# Part 2: docs/project-charter.md
- 
-Replace the table in "## 8. Timeline" with this:
- 
----
- 
-| Sprint | Dates | Goal |
-|---|---|---|
-| 0 | 17 – 30 Oct | Charter, requirements, GitHub board  |
-| 1 | 31 Oct – 13 Nov | Data spike started (lost to illness) |
-| 2 | 14 – 27 Nov | Data spike  |
-| 3 | 28 Nov – 11 Dec | Architecture, database design, devlog  |
-| 4 | 12 – 25 Dec | Local database + data pipeline backfill |
-| 5 | 26 Dec – 8 Jan | Finish pipeline + baseline model |
-| 6 | 9 – 22 Jan | API + first web page (end-to-end working) |
-| 7 | 23 Jan – 5 Feb | Predictions page + About Me + CI/CD |
-| 8 | 6 – 19 Feb | AWS deployment + v1 launch |
-| 9+ | Feb onward | Power BI report, better model, RAG chatbot (v2) |
- 
-> **Re-planned on 19 Dec (Sprint 3 retro):** the original plan assumed the database and pipeline would be done in Sprint 1. Illness and the data-source blocker moved everything about two sprints later. To keep a live v1 before the 2027 season, the Power BI report moves after v1.
